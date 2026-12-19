@@ -21,7 +21,7 @@ def should_delete(email, limit_date, keyword=None):
     else:
         return False
 
-def filter_emails(emails, limit_date, keyword):
+def filter_emails(emails, limit_date, keyword=None):
     results = []
 
     for email in emails:
